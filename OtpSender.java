@@ -6,9 +6,9 @@ import java.util.Scanner;
 public class OtpSender 
 {
 
-    public static final String ACCOUNT_SID = "ACc23e8435fd1a92fec52540e19865ad39";
-    public static final String AUTH_TOKEN = "a4f84362b70f15582da3dd8369845f84";
-    public static final String TWILIO_PHONE_NUMBER = "+18148211114"; 
+    public static final String ACCOUNT_SID = " ACCOUNT_SID";//replace your TWILIO ACCOUNT SID
+    public static final String AUTH_TOKEN = " AUTH_TOKEN";//replace your TWILIO AUTH TOKEN
+    public static final String TWILIO_PHONE_NUMBER = "TWILIO_PHONE_NUMBER"; //replace your TWILIO_PHONE_NUMBER
 
     public static void main(String[] args) 
     {
@@ -36,3 +36,4 @@ public class OtpSender
         scanner.close();
     }
 }
+
